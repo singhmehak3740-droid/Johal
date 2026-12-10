@@ -1,0 +1,6 @@
+{
+  "name": "World Airline Flight Simulator 3D",
+  "description": "A 3D open-world commercial airline flight simulator with realistic airports, procedural passenger aircraft, ground traffic, missions, career mode, and mobile landscape controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
